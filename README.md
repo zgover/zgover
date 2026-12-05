@@ -76,7 +76,7 @@ surface, and it's the one the team can least afford to touch. Aglyn is my answer
   <p>Your entire web presence, online. One canvas. No developer needed.</p>
 </div>
 
-Aglyn is a website platform for teams who need to ship and operate their own web presence —
+Aglyn is a website platform for teams or small businesses who need to ship and operate their own web presence —
 sites, commerce, forms, media, emailing, pos, and workflows — from one canvas, without handing it to a closed
 SaaS tool. Open source, self-hostable, and built by a company in the US.
 
