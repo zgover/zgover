@@ -14,7 +14,7 @@
 
 ---
 
-### What we've built
+### What we've built for you
 
 **[Aglyn](https://aglyn.com)** — an open-source, website platform for B2B SaaS teams cloud or self-hostable.
 A real drag-and-drop website builder, commerce platform, multi-tenant hosting, customer relationship management (CRM), point of sale (POS), email marketing, a plugin marketplace, MCP connector for Claude, ChatGPT, Cursor and more, command line interface (CLI), and a public REST API.
